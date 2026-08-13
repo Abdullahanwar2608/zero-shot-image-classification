@@ -1,0 +1,817 @@
+{
+  "antelope": [
+    "A medium-to-large hoofed mammal with long, spirally twisted or lyrate horns rising from the head.",
+    "The antelope has a slender, athletic body covered in short, coarse fur ranging from tan to reddish-brown.",
+    "Its white or pale underparts contrast sharply with the darker dorsal coat.",
+    "The face is narrow and elongated with large, dark eyes positioned on the sides of the head.",
+    "Four slender legs end in cloven hooves adapted for speed on open grassland terrain.",
+    "The tail is short and often dark-tipped, flicked frequently when the animal is alert.",
+    "Males typically display larger, more ornate horns than females, used for display and combat."
+  ],
+  "grizzly bear": [
+    "A very large, heavily built bear with a pronounced muscular hump above the front shoulders.",
+    "The coat is thick and shaggy, ranging from dark brown to blond, with silver-tipped guard hairs giving a grizzled appearance.",
+    "The face is broad and dished, with a concave profile, small rounded ears, and a large, protruding muzzle.",
+    "The front paws are massive with long, curved, non-retractable claws up to 10 cm in length.",
+    "The body is barrel-shaped and can weigh several hundred kilograms, making it one of the largest land predators.",
+    "The rump is noticeably lower than the shoulder hump, distinguishing it from the black bear.",
+    "Short, muscular legs support the enormous body, and the animal moves with a lumbering, rolling gait."
+  ],
+  "killer whale": [
+    "A large, unmistakable marine mammal with a striking jet-black dorsal surface and bright white ventral patches.",
+    "The tall, triangular dorsal fin can reach up to 1.8 metres in adult males, collapsing to one side in captivity.",
+    "A distinctive white oval eye-patch sits just above and behind each eye on the black head.",
+    "The body is robust and torpedo-shaped, streamlined for fast swimming in open ocean.",
+    "The tail flukes are broad and horizontal, providing powerful propulsion.",
+    "A light grey saddle patch behind the dorsal fin is unique to each individual.",
+    "The large, blunt, rounded head features a prominent melon forehead above the toothless beak area."
+  ],
+  "beaver": [
+    "A stocky, medium-sized rodent with a distinctive large, flat, paddle-shaped tail covered in dark, scaly skin.",
+    "The body is covered in dense, dark brown, waterproof fur with a lighter undercoat.",
+    "Large, prominent orange incisors are visible even when the mouth is closed.",
+    "The rear feet are large and webbed for swimming, while the front feet are small and dexterous.",
+    "The head is broad and flat with small eyes and ears set high on the skull.",
+    "The body is heavy and rounded, tapering to the broad tail used for balance and swimming.",
+    "Short, stout legs and a low-slung body give it a waddling gait on land."
+  ],
+  "dalmatian": [
+    "A medium-to-large dog with a short, dense, sleek white coat covered in clearly defined round black spots.",
+    "The body is athletic and muscular, built for endurance, with a deep chest and level back.",
+    "The head is long and flat with a moderately defined stop, brown or blue eyes, and pendant ears.",
+    "Spots are evenly distributed across the entire body including the face, ears, and tail.",
+    "The tail is long, tapering, and carried in a slight upward curve without curling.",
+    "The legs are long and straight, indicating speed and agility.",
+    "The nose is always black or brown (matching the spot colour), never pink or flesh-toned."
+  ],
+  "persian cat": [
+    "A medium-to-large cat with an extremely long, dense, silky coat flowing around the entire body.",
+    "The face is distinctively flat and pushed-in (brachycephalic), with a very short muzzle and nose.",
+    "Large, round, expressive eyes are set wide apart and can be blue, copper, green, or odd-coloured.",
+    "Small, rounded ears with tufts of fur sit low on the wide, rounded head.",
+    "The body is cobby and compact with a broad chest, heavy bone structure, and short, thick legs.",
+    "A very full, bushy tail is carried low and matches the luxurious coat length.",
+    "The coat comes in a vast array of colours and patterns, including solid, tabby, colourpoint, and bicolour."
+  ],
+  "horse": [
+    "A large, powerful hoofed mammal with a long neck, broad chest, and well-muscled hindquarters.",
+    "The coat is short and glossy in summer, available in bay, chestnut, grey, black, palomino, and pinto patterns.",
+    "A long, flowing mane runs along the crest of the neck, and a long tail falls from the hindquarters.",
+    "The legs are long and slender, each ending in a single large, hard hoof.",
+    "The head is long with large, mobile nostrils, wide-set eyes, and tall, upright ears.",
+    "The body is muscular and deep-chested, supported by four long, straight legs built for speed.",
+    "The withers (top of the shoulder) form a distinctive high point on the silhouette."
+  ],
+  "german shepherd": [
+    "A large, athletic dog with a well-proportioned body, straight back, and strong, muscular hindquarters.",
+    "The coat is dense and double-layered, typically tan and black or red and black in a saddle pattern.",
+    "The ears are large, erect, and pointed, giving the dog an alert, intelligent expression.",
+    "The muzzle is long and strong, with a scissors bite and a black nose.",
+    "The tail is bushy and sabre-shaped, carried in a slight curve at rest.",
+    "The hindquarters are notably angulated, creating a sloping back line from withers to tail.",
+    "The eyes are almond-shaped and dark brown, conveying confidence and attentiveness."
+  ],
+  "blue whale": [
+    "The largest animal on Earth, with an enormous, elongated, blue-grey body that can exceed 30 metres.",
+    "The skin has a mottled, pale blue-grey colouration with lighter spots and patches.",
+    "A very small, falcate or stubby dorsal fin is located far back on the body, near the tail.",
+    "The head is broad, flat, and U-shaped when viewed from above, constituting about a quarter of body length.",
+    "Baleen plates hang from the upper jaw, appearing black when the mouth is closed.",
+    "The tail flukes are wide and triangular with a notch in the centre, raised high before deep dives.",
+    "The body is extremely slender for its size, tapering smoothly to the tail."
+  ],
+  "siamese cat": [
+    "A slender, elegant cat with a long, tubular body, fine bones, and long, tapering legs.",
+    "The coat is short, fine, and lies close to the body; the base colour is cream or pale fawn.",
+    "Dark colour points — seal, chocolate, blue, or lilac — cover the face mask, ears, paws, and tail.",
+    "The head is wedge-shaped, forming a long, tapering triangle from the ears to the narrow muzzle.",
+    "Large, wide-set ears continue the triangular line of the head.",
+    "The eyes are almond-shaped, vivid blue, and slanted toward the nose.",
+    "The tail is long, thin, and tapering, matching the point colour."
+  ],
+  "skunk": [
+    "A small, stocky mammal with glossy jet-black fur and one or two bold white stripes running along the back.",
+    "The white stripe typically begins at the head as a narrow line and fans out across the back.",
+    "The tail is large, bushy, and held erect as a warning display; it is often black with white tips.",
+    "The head is small and triangular with a pointed snout, small eyes, and short rounded ears.",
+    "Short, muscular legs with prominent curved claws for digging are visible under the low-slung body.",
+    "The body is compact and rounded, roughly the size of a domestic cat.",
+    "The fur appears glossy and dense, making the black-and-white pattern highly visible as a warning signal."
+  ],
+  "mole": [
+    "A very small, burrowing mammal with a cylindrical, velvety body covered in dense, short, dark grey or black fur.",
+    "The fur has no grain direction, lying flat in any direction for easy movement through tunnels.",
+    "The front limbs are greatly enlarged into powerful, spade-like paws with broad, outward-facing claws.",
+    "The eyes are tiny, often hidden beneath the fur or covered by fused eyelids.",
+    "The ear openings are small and concealed beneath the fur, with no external ear pinnae.",
+    "The snout is long, flexible, and pink, extending beyond the jaw and used to sense prey.",
+    "The tail is short, held upright, and acts as a sensory organ for navigating backwards through tunnels."
+  ],
+  "tiger": [
+    "A very large cat with a muscular, orange body covered in distinctive vertical black stripes on a pale background.",
+    "The belly and inner limbs are white or cream, providing high contrast with the orange flanks.",
+    "The head is massive and rounded with a white ruff of fur framing the face.",
+    "Bold black facial stripes surround white cheek patches and form a W-shape on the forehead.",
+    "The ears are small and rounded with a white spot (ocellus) on the dark outer surface.",
+    "The tail is long, thick, and banded with black rings, ending in a dark tip.",
+    "Huge, retractable paws are padded for silent movement and equipped with long, curved claws."
+  ],
+  "hippopotamus": [
+    "A very large, barrel-shaped semi-aquatic mammal with smooth, hairless, grey-brown skin.",
+    "The skin secretes a reddish-pink oily fluid (blood-sweat) that moisturises and protects.",
+    "The massive head is enormous relative to the body, with widely spaced, prominent nostrils on top.",
+    "The jaw opens to reveal massive, curved lower canine tusks up to 50 cm long.",
+    "Short, column-like legs support the immense body, with four toes on each foot.",
+    "The eyes, ears, and nostrils are all set high on the head so the animal can breathe while submerged.",
+    "The body is completely smooth and nearly hairless, distinguishing it from other large mammals."
+  ],
+  "leopard": [
+    "A medium-to-large cat with a sleek, muscular body and a coat of pale yellow to tawny fur covered in black rosettes.",
+    "Rosettes are clustered ring-shaped spots arranged in irregular groups across the flanks and back.",
+    "The belly and inner limbs are white with smaller, sparser spots.",
+    "The head is large and round with a wide muzzle, prominent whisker pads, and green or amber eyes.",
+    "A long, cylindrical tail with a white tip and dark spots is carried in a gentle upward curve.",
+    "The body is stocky but highly flexible, with powerful forelimbs for climbing and dragging prey.",
+    "The legs are shorter relative to the body compared to a cheetah, giving a lower, more muscular profile."
+  ],
+  "moose": [
+    "The largest member of the deer family, with a massive, dark brown body on very long, thin legs.",
+    "Males carry enormous, broad, palmate (flat, hand-shaped) antlers that can span 1.8 metres.",
+    "The head is long and bulbous with a large, overhanging, bulbous muzzle (moose nose).",
+    "A pendant of skin and fur called a bell or dewlap hangs beneath the throat.",
+    "The coat is dark brown to black on the body, with greyish-white legs.",
+    "The shoulder hump is prominent, giving the animal a distinctive humped silhouette.",
+    "The tail is short and nearly invisible, unlike other deer species."
+  ],
+  "spider monkey": [
+    "A slender, medium-sized primate with disproportionately long arms, legs, and a very long prehensile tail.",
+    "The tail is bare-tipped and can grip branches firmly, functioning as a fifth limb.",
+    "The coat is typically black, dark brown, or reddish-brown, sometimes with paler underparts.",
+    "The face is bare, often with a light pink or pale skin surrounding the eyes and muzzle.",
+    "The hands have four long fingers but no opposable thumb, creating hook-like appendages for swinging.",
+    "The body is lightweight and compact relative to the elongated limbs.",
+    "When moving, it uses brachiation — swinging arm-over-arm — showing the extreme limb length."
+  ],
+  "humpback whale": [
+    "A large baleen whale with a dark grey to black dorsal surface and a white or patterned ventral surface.",
+    "The pectoral fins are extraordinarily long — up to one-third of the body length — and white or mottled.",
+    "The head has numerous rounded bumps (tubercles) along the rostrum and jaw edges.",
+    "The dorsal fin is small and set on a fleshy, humped back ridge, giving the species its name.",
+    "The tail flukes are broad, serrated along the trailing edge, and have unique black-and-white markings.",
+    "Deep grooves (pleats) run from the chin to the navel along the white throat.",
+    "The body is robust and stocky compared to rorquals, tapering to narrow tail stock."
+  ],
+  "elephant": [
+    "The largest land animal, with a massive, grey, thick-skinned body and large, fan-shaped ears.",
+    "The prehensile trunk is extremely long, composed of the fused nose and upper lip, used for grasping.",
+    "African elephants have very large, triangular ears; Asian elephants have smaller, rounded ears.",
+    "Long, curved ivory tusks (modified incisors) extend from the upper jaw in both sexes of African species.",
+    "Four massive, pillar-like legs support the enormous body weight.",
+    "The tail is thin and tapers to a tuft of coarse, wiry hair at the tip.",
+    "The wrinkled, sparse-haired skin is dark grey; the ears may be pink-tinged in African elephants."
+  ],
+  "gorilla": [
+    "The largest living primate, with a massive, heavily muscled body covered in short, jet-black fur.",
+    "Adult males develop a distinctive silver-grey patch on the back, earning the title silverback.",
+    "The face is bare, with a prominent bony brow ridge above deep-set dark eyes.",
+    "The arms are very long, reaching to the knees when standing, used for knuckle-walking.",
+    "The head has a pronounced sagittal crest (bony ridge on top) in adult males.",
+    "The chest is extremely broad and barrel-shaped with prominent pectoral muscles.",
+    "The nostrils are wide and flared, with a flat, broad nose and prominent nasal bridge."
+  ],
+  "ox": [
+    "A large, domesticated bovine with a massive, muscular body and a broad, deep chest.",
+    "The coat is short and can be black, brown, reddish-brown, grey, or white.",
+    "The head is large and rectangular with a wide, flat forehead and a broad, moist muzzle.",
+    "Curved, outward-pointing horns rise from the top of the skull and may be tipped inward.",
+    "Four stocky legs with cloven hooves support the heavy frame.",
+    "The dewlap (loose fold of skin) hangs below the throat and chest.",
+    "The back is broad and flat, and the animal has a noticeable hump over the shoulders in some breeds."
+  ],
+  "fox": [
+    "A small to medium-sized canid with a slender body, bushy tail, and pointed muzzle.",
+    "The coat is most commonly reddish-orange on the back and sides, with white underparts and chin.",
+    "The tail is long, bushy, and typically white-tipped, often as long as the body.",
+    "The legs are slim and dark-coloured, giving the impression of wearing dark stockings.",
+    "The ears are large, erect, triangular, and dark on the outer surface, always alert.",
+    "A darker saddle or cheek patches may be visible against the rufous base coat.",
+    "The eyes are amber or yellow-green with elliptical, vertically slit pupils."
+  ],
+  "sheep": [
+    "A medium-sized hoofed mammal with a woolly, curly fleece that can be white, grey, or black.",
+    "The face is covered in short hair rather than wool, revealing a narrow, elongated muzzle.",
+    "Both sexes or only males may have curving, spiral horns depending on the breed.",
+    "Four slender legs with cloven hooves support the stocky, rounded body.",
+    "The tail is short and is often docked in domesticated breeds, leaving a stump.",
+    "The fleece is dense, wavy, and forms a thick layer across the body, neck, and top of the head.",
+    "The eyes are amber with horizontal, rectangular pupils adapted for wide peripheral vision."
+  ],
+  "seal": [
+    "A medium-to-large marine mammal with a smooth, torpedo-shaped body and short, flipper-like limbs.",
+    "The coat is short, dense, and varies by species — silver-grey, brown, tan, or spotted patterns.",
+    "The front and rear limbs are modified into flat, paddle-shaped flippers with visible digit outlines.",
+    "The head is rounded and dog-like with large, dark eyes and prominent stiff whiskers (vibrissae).",
+    "The neck is flexible but the body lacks an obvious waist, flowing smoothly into the hind flippers.",
+    "No external ear pinnae are visible (unlike sea lions), with only small ear openings on the sides.",
+    "Pups are covered in soft, white or pale lanugo fur that moults within weeks."
+  ],
+  "chimpanzee": [
+    "A medium-sized ape with a compact, muscular body covered in coarse, dark brown to black hair.",
+    "The face, palms, and soles are bare; facial skin may be pink, dark, or mottled.",
+    "Large, protruding ears are prominent on the round, mostly hairless face.",
+    "Arms are longer than legs and the animal knuckle-walks on all fours on the ground.",
+    "The expressive face shows prominent brow ridges, mobile lips, and forward-facing dark eyes.",
+    "Juveniles may show white tufts of fur on the rump.",
+    "The body lacks a tail; the spine is curved giving a slightly hunched posture when sitting."
+  ],
+  "hamster": [
+    "A very small, compact rodent with a distinctively round, fat body on very short legs.",
+    "The coat is short and dense; the most common colouration is golden-brown above and white or grey below.",
+    "Characteristic expandable cheek pouches extend back toward the shoulders when filled with food.",
+    "The ears are small, rounded, and covered in fine hair.",
+    "The tail is extremely short and nearly invisible beneath the fur.",
+    "The eyes are small, round, and dark, often appearing bead-like on the broad face.",
+    "The fur can be solid, banded, or spotted in captive breeds."
+  ],
+  "squirrel": [
+    "A small to medium-sized rodent with a slender body and a characteristically large, bushy tail.",
+    "The tail is long, held aloft, and can be as long as the body, used for balance and signalling.",
+    "Common colouration ranges from reddish-brown (red squirrel) to grey (grey squirrel) with pale underparts.",
+    "The ears are pointed; in winter, some species grow prominent fur tufts at the ear tips.",
+    "Long, dexterous front claws are used for gripping and manipulating food.",
+    "The eyes are large and round, set on the sides of the head for wide-angle vision.",
+    "Hind legs are noticeably larger and more muscular than the forelegs, powering long jumps."
+  ],
+  "rhinoceros": [
+    "A very large, heavily built mammal with an unmistakable one or two pointed horns on the snout.",
+    "The skin is extremely thick, grey or brown, and appears almost armoured with deep folds at the neck.",
+    "The body is massive and barrel-shaped, supported by three-toed, column-like legs with thick hooves.",
+    "The head is large and long, topped by the prominent horn made of compacted keratin.",
+    "The ears are tubular and mobile, capable of rotating independently to detect sound.",
+    "The upper lip of white rhinos is wide and square for grazing; black rhinos have a pointed prehensile lip.",
+    "The tail is short and thin with a tuft of coarse hair at the tip."
+  ],
+  "rabbit": [
+    "A small, soft-furred mammal with very long, upright ears often exceeding the head length.",
+    "The coat is dense and fluffy, ranging from white, grey, and brown to black in domestic breeds.",
+    "The hind legs are dramatically longer and more muscular than the forelimbs, enabling powerful leaps.",
+    "The tail is short and puffball-like, white on the underside and dark on top.",
+    "The face has a small, twitching nose with a distinctive Y-shaped split upper lip.",
+    "Large, dark eyes are set on the sides of the head for nearly 360-degree vision.",
+    "The body is compact and rounded, carried low to the ground when at rest."
+  ],
+  "bat": [
+    "A small-to-medium nocturnal mammal with membranous wings stretched between elongated finger bones.",
+    "The wings (patagium) are thin, dark, semi-transparent skin extending from the body to the fingertips.",
+    "Most species have dark brown or grey fur on the body, with bare, leathery wing membranes.",
+    "The face varies widely: some have elaborate nose-leaf structures; others have simple, dog-like faces.",
+    "Large ears are common, often disproportionately large relative to body size.",
+    "The feet are small with curved claws adapted for hanging upside-down from roosting surfaces.",
+    "In flight, the wings beat rapidly and the body appears compact, with legs trailing behind."
+  ],
+  "giraffe": [
+    "The tallest living animal, with an extraordinarily long neck comprising up to half its total height.",
+    "The coat is tan or orange-brown with an irregular network of darker brown polygonal patches.",
+    "Short, skin-covered horn-like ossicones protrude from the top of the head in both sexes.",
+    "The legs are very long and slender, ending in large, cloven hooves.",
+    "The tail is long and thin with a dark tuft of coarse hair at the tip.",
+    "The body slopes downward from the high shoulders to the lower hindquarters.",
+    "The tongue is exceptionally long (up to 45 cm), dark blue-purple, and prehensile."
+  ],
+  "wolf": [
+    "A large canid with a lean, powerful build, deep chest, and long, strong legs built for endurance.",
+    "The coat is dense and double-layered; colours range from grey, brown, and black to nearly white.",
+    "The tail is straight and bushy, carried horizontally when running and drooped when at rest.",
+    "The head is large and broad with a long, strong muzzle, large nose, and prominent forehead.",
+    "The ears are medium-sized, triangular, and always erect, contrasting with dog breeds.",
+    "The eyes are amber, yellow, or orange with an intense, direct gaze.",
+    "Long legs and large, rounded paws with non-retractable claws make tracks distinct from dogs."
+  ],
+  "chihuahua": [
+    "The smallest dog breed, with a compact, slightly longer-than-tall body on slender legs.",
+    "The head is apple-shaped, rounded on top, with an extremely short, pointed muzzle.",
+    "Very large, erect, triangular ears dominate the head, creating a radar-like appearance.",
+    "The eyes are large, round, and dark or ruby in colour, set wide apart.",
+    "The coat may be short and smooth or long and soft; colours include fawn, black, chocolate, and cream.",
+    "The tail is moderately long, carried up or in a sickle curl over the back.",
+    "The tiny body is fine-boned and lightweight, yet sturdy relative to its miniature size."
+  ],
+  "rat": [
+    "A medium-sized rodent with a long, cylindrical body, pointed muzzle, and long hairless scaly tail.",
+    "The coat is coarse and typically grey or brown above, paler on the belly.",
+    "The tail is as long as or longer than the body, slightly tapering toward the tip.",
+    "The ears are large and rounded, covered in very fine, sparse hair.",
+    "The whiskers are long and prominent, extending well beyond the sides of the face.",
+    "The hind legs are slightly larger than the forelegs; all four feet have small, dexterous claws.",
+    "The eyes are small, beady, and dark, set on the sides of the narrow head."
+  ],
+  "weasel": [
+    "A very small carnivore with a long, slender, tubular body and a small, flattened head.",
+    "The coat is rich reddish-brown above and white or cream below, with a sharp colour boundary.",
+    "In winter, some populations turn entirely white (ermine) except for a black tail tip.",
+    "The tail is short and thin, about one-quarter of the body length, often with a black tip.",
+    "The legs are very short, giving a sinuous, flowing movement along the ground.",
+    "The neck is long and flexible, allowing the head to look in all directions from the elongated body.",
+    "The eyes are small, round, and dark; the ears are small and rounded."
+  ],
+  "otter": [
+    "A sleek, semi-aquatic mammal with a streamlined, elongated body and a long, muscular tail.",
+    "The coat is dense and waterproof, dark brown on top and paler cream or grey on the chest and chin.",
+    "The feet are webbed for swimming, with the hind feet being larger and more paddle-like.",
+    "The head is broad and flat with small, round ears, prominent whiskers, and a broad muzzle.",
+    "The tail is thick at the base, tapering to a point, and used as a rudder in water.",
+    "The whiskers (vibrissae) are long and sensitive, used for detecting fish under water.",
+    "The body appears stocky and cylindrical, with short but powerful legs."
+  ],
+  "buffalo": [
+    "A very large, heavy bovine with a massive, broad, low-slung head and powerful shoulders.",
+    "Both sexes have large, curved horns that meet in a broad, flattened boss across the forehead.",
+    "The coat is sparse, coarse, and dark grey to black, especially in adults.",
+    "The body is enormous and heavily muscled, with a barrel chest and pronounced neck hump.",
+    "Four thick, stocky legs support the heavy frame; the feet have large, wide-split hooves.",
+    "The tail is tufted with coarse hair at the tip and is held in a slight curve.",
+    "A sparse fringe of wiry hair hangs under the chin and throat (beard)."
+  ],
+  "zebra": [
+    "A horse-sized equid with a distinctive pattern of vertical black and white alternating stripes.",
+    "The stripes cover the entire body from nose to tail, including the mane, which is erect and striped.",
+    "The belly tends to have more widely spaced stripes or a pale ground between them.",
+    "The mane is short, stiff, and erect — unlike the flowing mane of a domestic horse.",
+    "The legs are striped down to the hooves, which are single and solid like a horse.",
+    "Shadow stripes (fainter brownish bands) may appear between the primary black stripes.",
+    "The body shape is compact and horse-like with a rounded barrel and strong hindquarters."
+  ],
+  "giant panda": [
+    "A large bear-like mammal with a dramatic, high-contrast black and white coat pattern.",
+    "The body, head, and ears are white or creamy; the eye patches, ears, muzzle, legs, and shoulders are black.",
+    "The head is very large and round with a broad, flat face and small, rounded black ears.",
+    "The distinctive black eye patches give it a distinctive masked appearance.",
+    "The front paw has a modified radial sesamoid bone acting as a pseudo-thumb for gripping bamboo.",
+    "The body is stocky and bear-like with a large, rounded belly and short, powerful limbs.",
+    "The tail is short and white, nearly invisible against the body."
+  ],
+  "deer": [
+    "A medium-sized hoofed mammal with a slender, graceful body and long, elegant legs.",
+    "Adult males (bucks) carry branching antlers shed and regrown annually; females (does) lack antlers in most species.",
+    "The coat is reddish-brown in summer and greyish-brown in winter; fawns have white spots.",
+    "The rump patch (around the tail) is white or pale cream, raised and flared as an alarm signal.",
+    "The tail is short and white on the underside, rapidly flagged when fleeing.",
+    "The face is narrow with large, dark eyes positioned on the sides and large, oval ears.",
+    "Four slender legs end in small, pointed, cloven hooves adapted for rapid movement."
+  ],
+  "bobcat": [
+    "A medium-sized wild cat with a short, stubby (bobbed) tail that gives the species its name.",
+    "The coat is tawny or brownish with darker brown or black spots and streaks on the body and legs.",
+    "The facial fur is slightly rufous with black-tipped ears and a narrow ruff on the cheeks.",
+    "The ear tips are tufted with short black fur, though less prominently than a lynx.",
+    "The paws are large and padded relative to body size for silent movement.",
+    "The hind legs are noticeably longer than the forelegs, giving the back a hunched appearance.",
+    "The tail is short, banded, and has a black-tipped top with white underside."
+  ],
+  "pig": [
+    "A stout, medium-to-large domestic animal with a barrel-shaped body on four short legs.",
+    "The skin is typically pink, but can be black, brown, spotted, or reddish in various breeds.",
+    "The face features a distinctive flat, disk-like snout with prominent nostrils.",
+    "The tail is short and often tightly curled into a corkscrew spiral.",
+    "The ears are large and either erect or floppy depending on breed.",
+    "The body appears rotund, with a broad back and rounded belly.",
+    "Sparse, coarse bristle-like hairs cover the skin."
+  ],
+  "lion": [
+    "A large, tawny-coloured cat with a muscular, slightly elongated body and a large, rounded head.",
+    "Adult males are distinguished by a full mane of dark brown, reddish-brown, or black fur around the head and neck.",
+    "Females are tawny brown without a mane, built for speed and agility.",
+    "The tail is long, thin, and ends in a distinctive dark tuft of hair.",
+    "Large, padded paws have fully retractable claws, used for gripping and holding prey.",
+    "The ears are small and rounded with dark colouration on the back.",
+    "A broad, flat face with a wide muzzle, amber eyes, and prominent whisker pads characterises the lion."
+  ],
+  "mouse": [
+    "A tiny rodent with a small, compact body, large, round ears, and a long, thin, naked tail.",
+    "The coat is short, smooth, and typically grey or light brown above, with a pale or white belly.",
+    "The tail is approximately as long as the head and body combined, hairless and ringed with fine scales.",
+    "The ears are large, rounded, and almost hairless, dominating the small head.",
+    "The eyes are small and bead-like, dark, and bulge slightly from the face.",
+    "The snout is pointed and ends in a small, blunt nose with long, fine whiskers.",
+    "Tiny, dexterous front paws and slightly larger hind feet are used for climbing and feeding."
+  ],
+  "polar bear": [
+    "A very large bear with a uniformly white or yellowish-white coat adapted for Arctic camouflage.",
+    "The fur appears white but individual hairs are actually colourless (hollow and translucent).",
+    "The body is elongated and streamlined compared to other bears, with a distinctly long neck.",
+    "The head is relatively small and narrow, with a long muzzle and small, rounded ears.",
+    "Large, paddle-like paws have rough pads and partial webbing for swimming.",
+    "A thick layer of blubber beneath the skin insulates against freezing water.",
+    "The skin under the white fur is black, visible around the nose and mouth."
+  ],
+  "collie": [
+    "A medium-to-large herding dog with a long, narrow, tapering muzzle and a gentle expression.",
+    "The rough collie has an abundant, long outer coat with a dense mane around the neck and chest.",
+    "Common colour patterns include sable and white, blue merle, tricolour (black-white-tan), and white.",
+    "The ears are three-quarters erect, with the tips folded forward, giving an alert, intelligent look.",
+    "The body is lean and athletic, built for endurance and agility rather than heavy muscle.",
+    "The tail is long, carried low with an upward swirl at the tip.",
+    "The smooth collie has a short, dense, flat coat without the flowing mane."
+  ],
+  "walrus": [
+    "A very large, heavy marine mammal with a distinctive pair of long white ivory tusks.",
+    "The skin is thick, wrinkled, and hairless in appearance, ranging from pinkish-brown to cinnamon.",
+    "The face has a broad, square muzzle covered in a dense array of stiff, whisker-like vibrissae.",
+    "Both sexes carry tusks, which are elongated upper canine teeth used for climbing and display.",
+    "The body is enormous and rolls of thick blubber fold around the neck and body.",
+    "Flippers replace limbs: front flippers for steering, rear flippers for propulsion.",
+    "Males have distinct bumps (bosses) on the neck and chest skin."
+  ],
+  "raccoon": [
+    "A medium-sized mammal instantly recognisable by its distinctive black face mask across the eyes.",
+    "The dense, grizzled grey-brown coat has a slightly salt-and-pepper texture.",
+    "The bushy tail has alternating rings of dark brown or black and pale grey.",
+    "The face mask is outlined in white, and white fur rings the dark eyes.",
+    "The pointed snout is dark at the tip with prominent whiskers.",
+    "Dexterous front paws with long, nimble fingers are used to manipulate food.",
+    "The body is stocky and rounded, with short legs and a slightly hunched posture."
+  ],
+  "cow": [
+    "A large, domesticated bovine with a bulky, rectangular body and a large, rectangular head.",
+    "Common breeds include black-and-white Holstein, all-brown Jersey, or Hereford (red-brown with white face).",
+    "Females have a large, prominent, pink udder hanging beneath the belly with four teats.",
+    "The horns (present in some breeds) curve outward and upward from the forehead.",
+    "The skin is loose and covered in short, coarse hair; dewlap hangs under the throat.",
+    "The tail is long and thin, ending in a dark tuft of coarse hair.",
+    "Large, cloven hooves and sturdy, column-like legs support the heavy body."
+  ],
+  "dolphin": [
+    "A small-to-medium cetacean with a sleek, streamlined, spindle-shaped body built for fast swimming.",
+    "The skin is smooth and rubbery, typically dark grey on the dorsal surface and lighter or white on the belly.",
+    "The snout (rostrum) is elongated into a distinctive beak with rows of conical teeth.",
+    "A prominent, curved (falcate) dorsal fin sits at the midpoint of the back.",
+    "The pectoral flippers are blade-shaped and used for steering and braking.",
+    "A white or pale grey patch sweeps along the flank in many species (like the common dolphin).",
+    "The tail flukes are horizontal, notched in the centre, and powered by vertical undulation."
+  ],
+  "orangutan": [
+    "A large ape with long, shaggy, reddish-orange to auburn fur that gives the species its distinctive colour.",
+    "The arms are extremely long — arm span can exceed height — used for brachiation in the forest canopy.",
+    "Adult males develop distinctive cheek flanges (large, fleshy pads) on either side of the face.",
+    "The face is bare with a prominent prognathous jaw and a cup-like chin.",
+    "Hands and feet are adapted for gripping with a strong, hook-like grip.",
+    "The body is large and rotund, with the long orange hair hanging freely from the arms.",
+    "Adult males have a large throat sac producing loud, long calls audible for kilometres."
+  ],
+  "class_1": [
+    "A class_1 features a compact, elongated body structure covered in textured surface patterns with sharp contrasting color bands along its flanks.",
+    "The head of a class_1 is broad and distinct, featuring prominent eyes, a defined facial mask, and short erect structural appendages.",
+    "It possesses medium-sized appendages with visible jointing and specialized digits that allow it to traverse varied terrain effectively.",
+    "A class_1 displays a prominent dorsal ridge or dark stripe running continuously from the neck down to the base of its tail.",
+    "The underside of a class_1 exhibits a pale, uniform coloration that contrasts noticeably with its darker, patterned upper torso.",
+    "Its body surface consists of layered, dense textures with matte or subtle reflective qualities visible under natural outdoor lighting.",
+    "A class_1 is characterized by a tapered tail and distinct facial markings around the orbital region that separate it from similar visual classes."
+  ],
+  "class_2": [
+    "A large, torpedo-shaped fish featuring a dark slate-gray dorsal surface sharply contrasted against a bright white ventral underside.",
+    "A prominent, tall triangular dorsal fin positioned centrally on the back, accompanied by smaller secondary dorsal and anal fins.",
+    "A heavy, conical snout with small, solid black eyes and distinct nostrils positioned near the tip of the head.",
+    "A wide crescent-shaped mouth located underneath the snout, lined with multiple rows of broad, triangular, serrated teeth.",
+    "Five long vertical gill slits visible along each side of the body just forward of the large, rigid pectoral fins.",
+    "A powerful, nearly symmetrical crescent-shaped tail fin with broad upper and lower lobes connected by a thick caudal keel.",
+    "A distinct, jagged line of countershading dividing the dark gray upper body from the pale white belly along its lateral flank."
+  ],
+  "class_3": [
+    "A large grey shark featuring dark vertical stripes and spots along its dorsal sides, resembling a tiger's pattern.",
+    "A heavy, hydrodynamic body with a broad, blunt head and a short, wide snout relative to other shark species.",
+    "A pale white or cream-colored underside that sharply contrasts with its dark, patterned upper torso for countershading.",
+    "A high, triangular primary dorsal fin situated behind large pectoral fins, with a tall upper tail lobe.",
+    "Distinct dark vertical bars running down the grey flanks, becoming lighter and less defined towards the pale belly.",
+    "A large marine predator with dark circular eyes, visible gill slits on the sides, and sleek, rough-textured grey skin.",
+    "A wide, curved jaw line containing notched, serrated teeth set beneath a broad, flattened head in clear oceanic waters."
+  ],
+  "class_4": [
+    "A photo of a class 4.",
+    "An image showing a class 4 with its characteristic visual features.",
+    "The class 4 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 4 displaying typical colouration and body shape.",
+    "The class 4 can be identified by its unique physical characteristics."
+  ],
+  "class_5": [
+    "A photo of a class 5.",
+    "An image showing a class 5 with its characteristic visual features.",
+    "The class 5 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 5 displaying typical colouration and body shape.",
+    "The class 5 can be identified by its unique physical characteristics."
+  ],
+  "class_6": [
+    "A photo of a class 6.",
+    "An image showing a class 6 with its characteristic visual features.",
+    "The class 6 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 6 displaying typical colouration and body shape.",
+    "The class 6 can be identified by its unique physical characteristics."
+  ],
+  "class_7": [
+    "A photo of a class 7.",
+    "An image showing a class 7 with its characteristic visual features.",
+    "The class 7 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 7 displaying typical colouration and body shape.",
+    "The class 7 can be identified by its unique physical characteristics."
+  ],
+  "class_8": [
+    "A photo of a class 8.",
+    "An image showing a class 8 with its characteristic visual features.",
+    "The class 8 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 8 displaying typical colouration and body shape.",
+    "The class 8 can be identified by its unique physical characteristics."
+  ],
+  "class_9": [
+    "A photo of a class 9.",
+    "An image showing a class 9 with its characteristic visual features.",
+    "The class 9 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 9 displaying typical colouration and body shape.",
+    "The class 9 can be identified by its unique physical characteristics."
+  ],
+  "class_10": [
+    "A photo of a class 10.",
+    "An image showing a class 10 with its characteristic visual features.",
+    "The class 10 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 10 displaying typical colouration and body shape.",
+    "The class 10 can be identified by its unique physical characteristics."
+  ],
+  "class_11": [
+    "A photo of a class 11.",
+    "An image showing a class 11 with its characteristic visual features.",
+    "The class 11 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 11 displaying typical colouration and body shape.",
+    "The class 11 can be identified by its unique physical characteristics."
+  ],
+  "class_12": [
+    "A photo of a class 12.",
+    "An image showing a class 12 with its characteristic visual features.",
+    "The class 12 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 12 displaying typical colouration and body shape.",
+    "The class 12 can be identified by its unique physical characteristics."
+  ],
+  "class_13": [
+    "A photo of a class 13.",
+    "An image showing a class 13 with its characteristic visual features.",
+    "The class 13 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 13 displaying typical colouration and body shape.",
+    "The class 13 can be identified by its unique physical characteristics."
+  ],
+  "class_14": [
+    "A photo of a class 14.",
+    "An image showing a class 14 with its characteristic visual features.",
+    "The class 14 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 14 displaying typical colouration and body shape.",
+    "The class 14 can be identified by its unique physical characteristics."
+  ],
+  "class_15": [
+    "A photo of a class 15.",
+    "An image showing a class 15 with its characteristic visual features.",
+    "The class 15 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 15 displaying typical colouration and body shape.",
+    "The class 15 can be identified by its unique physical characteristics."
+  ],
+  "class_16": [
+    "A photo of a class 16.",
+    "An image showing a class 16 with its characteristic visual features.",
+    "The class 16 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 16 displaying typical colouration and body shape.",
+    "The class 16 can be identified by its unique physical characteristics."
+  ],
+  "class_17": [
+    "A photo of a class 17.",
+    "An image showing a class 17 with its characteristic visual features.",
+    "The class 17 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 17 displaying typical colouration and body shape.",
+    "The class 17 can be identified by its unique physical characteristics."
+  ],
+  "class_18": [
+    "A photo of a class 18.",
+    "An image showing a class 18 with its characteristic visual features.",
+    "The class 18 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 18 displaying typical colouration and body shape.",
+    "The class 18 can be identified by its unique physical characteristics."
+  ],
+  "class_19": [
+    "A photo of a class 19.",
+    "An image showing a class 19 with its characteristic visual features.",
+    "The class 19 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 19 displaying typical colouration and body shape.",
+    "The class 19 can be identified by its unique physical characteristics."
+  ],
+  "class_20": [
+    "A photo of a class 20.",
+    "An image showing a class 20 with its characteristic visual features.",
+    "The class 20 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 20 displaying typical colouration and body shape.",
+    "The class 20 can be identified by its unique physical characteristics."
+  ],
+  "class_21": [
+    "A photo of a class 21.",
+    "An image showing a class 21 with its characteristic visual features.",
+    "The class 21 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 21 displaying typical colouration and body shape.",
+    "The class 21 can be identified by its unique physical characteristics."
+  ],
+  "class_22": [
+    "A photo of a class 22.",
+    "An image showing a class 22 with its characteristic visual features.",
+    "The class 22 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 22 displaying typical colouration and body shape.",
+    "The class 22 can be identified by its unique physical characteristics."
+  ],
+  "class_23": [
+    "A photo of a class 23.",
+    "An image showing a class 23 with its characteristic visual features.",
+    "The class 23 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 23 displaying typical colouration and body shape.",
+    "The class 23 can be identified by its unique physical characteristics."
+  ],
+  "class_24": [
+    "A photo of a class 24.",
+    "An image showing a class 24 with its characteristic visual features.",
+    "The class 24 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 24 displaying typical colouration and body shape.",
+    "The class 24 can be identified by its unique physical characteristics."
+  ],
+  "class_25": [
+    "A photo of a class 25.",
+    "An image showing a class 25 with its characteristic visual features.",
+    "The class 25 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 25 displaying typical colouration and body shape.",
+    "The class 25 can be identified by its unique physical characteristics."
+  ],
+  "class_26": [
+    "A photo of a class 26.",
+    "An image showing a class 26 with its characteristic visual features.",
+    "The class 26 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 26 displaying typical colouration and body shape.",
+    "The class 26 can be identified by its unique physical characteristics."
+  ],
+  "class_27": [
+    "A photo of a class 27.",
+    "An image showing a class 27 with its characteristic visual features.",
+    "The class 27 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 27 displaying typical colouration and body shape.",
+    "The class 27 can be identified by its unique physical characteristics."
+  ],
+  "class_28": [
+    "A photo of a class 28.",
+    "An image showing a class 28 with its characteristic visual features.",
+    "The class 28 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 28 displaying typical colouration and body shape.",
+    "The class 28 can be identified by its unique physical characteristics."
+  ],
+  "class_29": [
+    "A photo of a class 29.",
+    "An image showing a class 29 with its characteristic visual features.",
+    "The class 29 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 29 displaying typical colouration and body shape.",
+    "The class 29 can be identified by its unique physical characteristics."
+  ],
+  "class_30": [
+    "A photo of a class 30.",
+    "An image showing a class 30 with its characteristic visual features.",
+    "The class 30 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 30 displaying typical colouration and body shape.",
+    "The class 30 can be identified by its unique physical characteristics."
+  ],
+  "class_31": [
+    "A photo of a class 31.",
+    "An image showing a class 31 with its characteristic visual features.",
+    "The class 31 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 31 displaying typical colouration and body shape.",
+    "The class 31 can be identified by its unique physical characteristics."
+  ],
+  "class_32": [
+    "A photo of a class 32.",
+    "An image showing a class 32 with its characteristic visual features.",
+    "The class 32 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 32 displaying typical colouration and body shape.",
+    "The class 32 can be identified by its unique physical characteristics."
+  ],
+  "class_33": [
+    "A photo of a class 33.",
+    "An image showing a class 33 with its characteristic visual features.",
+    "The class 33 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 33 displaying typical colouration and body shape.",
+    "The class 33 can be identified by its unique physical characteristics."
+  ],
+  "class_34": [
+    "A photo of a class 34.",
+    "An image showing a class 34 with its characteristic visual features.",
+    "The class 34 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 34 displaying typical colouration and body shape.",
+    "The class 34 can be identified by its unique physical characteristics."
+  ],
+  "class_35": [
+    "A photo of a class 35.",
+    "An image showing a class 35 with its characteristic visual features.",
+    "The class 35 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 35 displaying typical colouration and body shape.",
+    "The class 35 can be identified by its unique physical characteristics."
+  ],
+  "class_36": [
+    "A photo of a class 36.",
+    "An image showing a class 36 with its characteristic visual features.",
+    "The class 36 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 36 displaying typical colouration and body shape.",
+    "The class 36 can be identified by its unique physical characteristics."
+  ],
+  "class_37": [
+    "A photo of a class 37.",
+    "An image showing a class 37 with its characteristic visual features.",
+    "The class 37 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 37 displaying typical colouration and body shape.",
+    "The class 37 can be identified by its unique physical characteristics."
+  ],
+  "class_38": [
+    "A photo of a class 38.",
+    "An image showing a class 38 with its characteristic visual features.",
+    "The class 38 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 38 displaying typical colouration and body shape.",
+    "The class 38 can be identified by its unique physical characteristics."
+  ],
+  "class_39": [
+    "A photo of a class 39.",
+    "An image showing a class 39 with its characteristic visual features.",
+    "The class 39 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 39 displaying typical colouration and body shape.",
+    "The class 39 can be identified by its unique physical characteristics."
+  ],
+  "class_40": [
+    "A photo of a class 40.",
+    "An image showing a class 40 with its characteristic visual features.",
+    "The class 40 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 40 displaying typical colouration and body shape.",
+    "The class 40 can be identified by its unique physical characteristics."
+  ],
+  "class_41": [
+    "A photo of a class 41.",
+    "An image showing a class 41 with its characteristic visual features.",
+    "The class 41 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 41 displaying typical colouration and body shape.",
+    "The class 41 can be identified by its unique physical characteristics."
+  ],
+  "class_42": [
+    "A photo of a class 42.",
+    "An image showing a class 42 with its characteristic visual features.",
+    "The class 42 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 42 displaying typical colouration and body shape.",
+    "The class 42 can be identified by its unique physical characteristics."
+  ],
+  "class_43": [
+    "A photo of a class 43.",
+    "An image showing a class 43 with its characteristic visual features.",
+    "The class 43 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 43 displaying typical colouration and body shape.",
+    "The class 43 can be identified by its unique physical characteristics."
+  ],
+  "class_44": [
+    "A photo of a class 44.",
+    "An image showing a class 44 with its characteristic visual features.",
+    "The class 44 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 44 displaying typical colouration and body shape.",
+    "The class 44 can be identified by its unique physical characteristics."
+  ],
+  "class_45": [
+    "A photo of a class 45.",
+    "An image showing a class 45 with its characteristic visual features.",
+    "The class 45 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 45 displaying typical colouration and body shape.",
+    "The class 45 can be identified by its unique physical characteristics."
+  ],
+  "class_46": [
+    "A photo of a class 46.",
+    "An image showing a class 46 with its characteristic visual features.",
+    "The class 46 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 46 displaying typical colouration and body shape.",
+    "The class 46 can be identified by its unique physical characteristics."
+  ],
+  "class_47": [
+    "A photo of a class 47.",
+    "An image showing a class 47 with its characteristic visual features.",
+    "The class 47 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 47 displaying typical colouration and body shape.",
+    "The class 47 can be identified by its unique physical characteristics."
+  ],
+  "class_48": [
+    "A photo of a class 48.",
+    "An image showing a class 48 with its characteristic visual features.",
+    "The class 48 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 48 displaying typical colouration and body shape.",
+    "The class 48 can be identified by its unique physical characteristics."
+  ],
+  "class_49": [
+    "A photo of a class 49.",
+    "An image showing a class 49 with its characteristic visual features.",
+    "The class 49 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 49 displaying typical colouration and body shape.",
+    "The class 49 can be identified by its unique physical characteristics."
+  ],
+  "class_50": [
+    "A photo of a class 50.",
+    "An image showing a class 50 with its characteristic visual features.",
+    "The class 50 is recognisable by its distinctive appearance and markings.",
+    "A clear view of a class 50 displaying typical colouration and body shape.",
+    "The class 50 can be identified by its unique physical characteristics."
+  ]
+}

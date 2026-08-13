@@ -1,0 +1,53 @@
+dataset:
+  data_dir: data/raw
+  gbu_url: https://datasets.d2.mpi-inf.mpg.de/xian/cvpr18xian.zip
+  name: AWA2
+  split: PS
+evaluation:
+  batch_size: 512
+  czsl: true
+  gzsl: true
+  metrics:
+  - top1_accuracy
+  - harmonic_mean
+llm:
+  api_key: ''
+  api_key_env: GEMINI_API_KEY
+  cache_file: llm/cached_descriptions.json
+  descriptions_per_class: 7
+  fallback_to_cache: true
+  force_regenerate: false
+  gemini_model: gemini-2.0-flash
+  model_name: gemini-flash-latest
+  provider: gemini
+models:
+  clip:
+    fallback_encoder: sentence-transformers
+    model_name: ViT-B-32
+    pretrained: openai
+    st_model: all-MiniLM-L6-v2
+    text_template: a photo of a {classname}, which is {description}
+  dap:
+    max_iter: 500
+    regularization: 0.1
+  eszsl:
+    alpha: 1.0
+    gamma: 1.0
+  llm_clip:
+    projection_regularization: 1.0
+    temperature: 0.07
+  run_clip_name: true
+  run_dap: true
+  run_eszsl: true
+  run_llm_clip: true
+output:
+  dpi: 150
+  generate_guidelines: true
+  generate_report: true
+  plot_format: png
+  save_confusion_matrix: true
+  save_per_class_accuracy: true
+  save_plots: true
+output_dir: output
+project_name: LLM-Enhanced Zero-Shot Image Classification
+seed: 42
